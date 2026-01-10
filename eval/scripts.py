@@ -2,7 +2,7 @@ import re
 from typing import Union, Optional, Any
 import regex
 from bundled.latex2sympy2.latex2sympy2 import latex2sympy
-from bundled.symeval import EvaluatorMath
+from bundled.symeval.core import EvaluatorMath
 import multiprocessing
 from math import isclose
 import time
