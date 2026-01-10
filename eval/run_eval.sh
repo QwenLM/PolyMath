@@ -1,7 +1,7 @@
 model_list=(qwq-32b)
 language_list=(en zh ar bn de es fr id it ja ko ms pt ru sw te th vi)
 language_list=(zh ja te)
-level_list=(low middle high top)
+level_list=(low medium high top)
 
 for i in ${model_list[*]}; do
     for j in ${language_list[*]}; do
